@@ -1,0 +1,113 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter/Inter-VariableFont.ttf") format("truetype");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    --color-text: #f3efef;
+    --color-background: #161314;
+    --color-background-secondary: #282828;
+    --color-primary: #e04038;
+    --color-secondary: #f08c28;
+    --color-accent: #fcc432;
+
+    --font-body: "Inter", system-ui, sans-serif;
+    --font-heading: var(--font-body);
+    --font-heading-weight: 600;
+
+    --space-section: clamp(3rem, 8vw, 6rem);
+    --radius: 0.5rem;
+
+    --bs-body-font-family: var(--font-body);
+    --bs-body-color: var(--color-text);
+    --bs-body-bg: var(--color-background);
+}
+
+h1, h2, h3, h4, h5, h6 { 
+    font-family: var(--font-heading);
+    font-weight: var(--font-heading-weight);
+    color: var(--color-text);
+}
+h1 { font-size: clamp(2rem, 5vw + 1rem, 3.5rem); }
+h2 { font-size: clamp(1.5rem, 3vw + 1rem, 2.25rem); }
+
+a { color: var(--color-primary); }
+a:hover {color: var(--color-secondary);}
+
+section { padding-block: var(--space-section); }
+
+.card { 
+    border-radius: var(--radius); 
+    background: var(--color-background-secondary); 
+}
+
+.navbar {
+  --bs-navbar-brand-color: var(--color-text);
+  --bs-navbar-brand-hover-color: var(--color-accent);
+  --bs-navbar-color: var(--color-text);
+  --bs-navbar-hover-color: var(--color-accent);
+  --bs-navbar-active-color: var(--color-secondary);
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23f3efef' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  --bs-navbar-toggler-border-color: var(--color-text);
+  --bs-navbar-toggler-focus-width: 0.1rem;
+
+  background: linear-gradient(100deg, var(--color-primary), var(--color-background-secondary));
+  border-bottom: 1px solid var(--color-background-secondary);
+}
+
+.offcanvas {
+    --bs-offcanvas-bg: color-mix(in srgb, var(--color-secondary) 85%, transparent);
+    --bs-offcanvas-width: min(18rem, 80vw);
+}
+
+.footer {
+    background: linear-gradient(180deg, var(--color-background-secondary), var(--color-background)); 
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  color: var(--color-text);
+  border-radius: var(--radius);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  color: var(--color-secondary);
+  border: 1px solid var(--color-secondary);
+}
+
+.icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+          mask: var(--icon) center / contain no-repeat;
+}
+
+.icon-mail { --icon: url("../images/envelope-fill.svg"); }
+
+.email-link .icon {
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.icon-github   { --icon: url("../images/github.svg"); }
+.icon-linkedin { --icon: url("../images/linkedin.svg"); }
+
+@media (max-width: 767.98px) {
+  .offcanvas .nav-link {
+    font-size: 1.5rem;
+    font-weight: 500;
+    padding-block: 0.75rem;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+}
+

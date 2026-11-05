@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Christian González">
+        <meta name="description" content="Software development, technical art, machine learning.">        
+        <!--link rel="icon" href="images/favicon.png" type="image/x-icon"-->
+        <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="styles/style.css">
+        <title>Christian González - Portfolio</title>
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expand-md sticky-top">
+            <div class="container">
+                <a href="#" class="navbar-brand fw-medium">Christian González</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="nav">
+                     <div class="offcanvas-header">
+                        <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="offcanvas" data-bs-target="#nav" aria-label="Close"></button>
+                    </div>                 
+                    <div class="offcanvas-body flex-grow-1">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a href="#portfolio" class="nav-link" aria-current="true">Portfolio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#about" class="nav-link" aria-current="true">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#contact"class="nav-link" aria-current="true">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <header>            
+        </header>
+
+        <main>
+            <section id="portfolio">
+                <div class="container">
+                    <h2 class="text-center mb-5 pt-4">Portfolio</h2>
+                </div>
+            </section>
+            
+            <section id="about">
+                <div class="container">
+                    <h2 class="text-center mb-5 pt-4">About</h2>
+                </div>
+            </section>
+
+            <section id="contact">
+                <div class="container">
+                    <h2 class="text-center mb-5 pt-4">Contact</h2>
+                    <p class="text-center fs-5">Happy to hear from you at:</p>
+
+                    <div class="d-flex justify-content-center">  
+                        <a href="mailto:chrisalmonte@protonmail.com" class="email-link d-inline-flex align-items-center gap-2 text-decoration-none fs-5">
+                            <span class="icon icon-mail" aria-hidden="true"></span>
+                            <span>chrisalmonte@protonmail.com</span>
+                        </a>
+                    </div>
+
+                    <ul class="social-links list-unstyled d-flex justify-content-center gap-3 mb-0 pb-3 mt-5">
+                        <li>
+                            <a href="https://github.com/chrisalmonte" class="social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                                <span class="icon icon-github" aria-hidden="true"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/chris-almonte" class="social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                                <span class="icon icon-linkedin" aria-hidden="true"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center">
+            <div class="container-fill footer">
+                <p class="pt-4 pb-2">© Christian González 2026.</small>
+            </div>
+        </footer>
+        
+        <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="scripts/main.js"></script>
+    </body>
+
+</html>
