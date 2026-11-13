@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="author" content="Christian González">
-        <meta name="description" content="Software development, technical art, machine learning.">        
+        <meta name="description" content="Software development, technical art, machine learning.">
+        <!-- add open graph tags -->     
         <!--link rel="icon" href="images/favicon.png" type="image/x-icon"-->
         <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
         <link rel="stylesheet" href="styles/style.css">
@@ -13,53 +14,88 @@
     </head>
 
     <body>
-        <nav class="navbar navbar-expand-md sticky-top">
-            <div class="container">
-                <a href="#" class="navbar-brand fw-medium">Christian González</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#nav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="offcanvas offcanvas-end" tabindex="-1" id="nav">
-                     <div class="offcanvas-header">
-                        <button type="button" class="btn-close btn-close-white"
-                        data-bs-dismiss="offcanvas" data-bs-target="#nav" aria-label="Close"></button>
-                    </div>                 
-                    <div class="offcanvas-body flex-grow-1">
-                        <ul class="navbar-nav ms-auto">
-                            <li class="nav-item">
-                                <a href="#portfolio" class="nav-link" aria-current="true">Portfolio</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="#about" class="nav-link" aria-current="true">About</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="#contact"class="nav-link" aria-current="true">Contact</a>
-                            </li>
-                        </ul>
+        <!-- Navbar -->
+        <header class="sticky-top">
+            <nav class="navbar navbar-expand-md">
+                <div class="container">
+                    <a href="#" class="navbar-brand fw-medium">Christian González</a>
+                    <button class="navbar-toggler btn-round btn-round-light" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#nav" aria-controls="nav" aria-label="Open menu">
+                        <span class="icon icon-hamburger" aria-hidden="true"></span>
+                    </button>
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="nav" aria-label="Menu">
+                        <div class="offcanvas-header">
+                            <button type="button" class="btn-round ms-auto" data-bs-dismiss="offcanvas" data-bs-target="#nav"
+                                aria-label="Close">
+                                <span class="icon icon-close" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                        <div class="offcanvas-body flex-grow-1">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="#about" class="nav-link">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="#contact" class="nav-link">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </nav>
-
-        <header>            
+            </nav>
         </header>
 
         <main>
-            <section id="portfolio">
+            <h1 id="hero-title" class="visually-hidden">Christian González, portfolio</h1>
+
+            <section id="portfolio" aria-labelledby="portfolio-title">
                 <div class="container">
-                    <h2 class="text-center mb-5 pt-4">Portfolio</h2>
+                    <h2 id="portfolio-title" class="text-center mb-5 pt-4">Portfolio</h2>
+                    <p class="text-center pb-3">Click on a project to read more about it and filter by category.</p>
+            
+                    <div class="d-flex flex-wrap justify-content-center gap-2 mb-5" id="filters">
+                        <button type="button" class="btn btn-filter active" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="btn btn-filter" data-filter="app" aria-pressed="false">Apps</button>
+                        <button type="button" class="btn btn-filter" data-filter="cg" aria-pressed="false">CG</button>
+                    </div>
+
+                    <!-- Cards -->
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">                        
+                        <!-- BRAIN APP-->
+                        <div class="col project" data-category="app">
+                            <article class="card h-100 position-relative">
+                                <img src="images/projects/brain-app/thumbnail.webp" class="card-img-top"
+                                    alt="Screenshot of the Interactive Brain app." loading="lazy">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <button type="button" class="project-open stretched-link" data-bs-toggle="modal"
+                                            data-bs-target="#projectModal" data-project="brain-app">Brain Anatomy Viewer</button>
+                                    </h3>
+                                    <p class="card-text">An educational web/desktop application.</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <span class="badge-separator" aria-hidden="true"></span>
+                                    <span class="badge badge-tag">C#</span>
+                                    <span class="badge badge-tag">Unity</span>
+                                </div>
+                            </article>
+                        </div>       
+                    </div>
                 </div>
             </section>
             
-            <section id="about">
+            <section id="about" aria-labelledby="about-title">
                 <div class="container">
-                    <h2 class="text-center mb-5 pt-4">About</h2>
+                    <h2 id="about-title" class="text-center mb-5 pt-4">About</h2>
                 </div>
             </section>
 
-            <section id="contact">
+            <section id="contact" aria-labelledby="contact-title">
                 <div class="container">
-                    <h2 class="text-center mb-5 pt-4">Contact</h2>
+                    <h2 id="contact-title" class="text-center mb-5 pt-4">Contact</h2>
                     <p class="text-center fs-5">Happy to hear from you at:</p>
 
                     <div class="d-flex justify-content-center">  
@@ -71,15 +107,15 @@
 
                     <ul class="social-links list-unstyled d-flex justify-content-center gap-3 mb-0 pb-3 mt-5">
                         <li>
-                            <a href="https://github.com/chrisalmonte" class="social-link"
-                            target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-                                <span class="icon icon-github" aria-hidden="true"></span>
+                            <a href="https://www.linkedin.com/in/chris-almonte" class="social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                                <span class="icon icon-linkedin social-link-icon" aria-hidden="true"></span>
                             </a>
                         </li>
                         <li>
-                            <a href="https://www.linkedin.com/in/chris-almonte" class="social-link"
-                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-                                <span class="icon icon-linkedin" aria-hidden="true"></span>
+                            <a href="https://github.com/chrisalmonte" class="social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                                <span class="icon icon-github social-link-icon" aria-hidden="true"></span>
                             </a>
                         </li>
                     </ul>
@@ -88,10 +124,30 @@
         </main>
 
         <footer class="text-center">
-            <div class="container-fill footer">
-                <p class="pt-4 pb-2">© Christian González 2026.</small>
+            <div class="footer">
+                <p class="pt-4 pb-2">© Christian González 2026</p>
             </div>
         </footer>
+
+        <!-- modal template-->
+        <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg modal-fullscreen-sm-down">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="btn-round btn-round-light" data-modal-action="top" aria-label="Scroll to top of project">
+                            <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
+                        </button>                            
+                        <button type="button" class="btn-round btn-round-light ms-auto" data-bs-dismiss="modal" aria-label="Close">
+                            <span class="icon icon-close" aria-hidden="true"></span>
+                        </button>                            
+                        </div>
+                    <div class="modal-body">
+                        <h2 class="modal-title text-center mb-5" id="projectModalTitle"></h2>
+                        <div id="projectModalBody"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
         
         <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
         <script src="scripts/main.js"></script>
