@@ -1,6 +1,6 @@
 @font-face {
     font-family: "Inter";
-    src: url("../assets/fonts/Inter/Inter-VariableFont.ttf") format("truetype");
+    src: url("/fonts/Inter/Inter-VariableFont.ttf") format("truetype");
     font-weight: 100 900;
     font-display: swap;
 }
@@ -53,6 +53,13 @@ section { padding-block: var(--space-section); }
           mask: var(--icon) center / contain no-repeat;
 }
 
+.h-line {
+  border: none;
+  height: 1px;
+  margin-bottom: 3rem;
+  background: linear-gradient(to right, transparent, var(--color-text), transparent);
+}
+
 /* Buttons */
 .btn-round {
   --btn-round-size: 2.5rem;
@@ -93,6 +100,16 @@ section { padding-block: var(--space-section); }
   --btn-round-bg-active: color-mix(in srgb, var(--color-text) 30%, transparent);
 }
 
+.btn-round-link {
+  text-decoration: none;
+}
+
+.btn-round-link:hover,
+.btn-round-link:focus-visible,
+.btn-round-link:active {
+  color: var(--color-text);
+}
+
 /* Navbar */
 .icon-hamburger { --icon: url("../images/list.svg"); }
 
@@ -117,6 +134,10 @@ section { padding-block: var(--space-section); }
 .navbar-brand:hover,
 .navbar-brand:focus-visible {
   color: var(--bs-navbar-brand-hover-color);
+}
+
+.nav-link {
+  font-weight: 500;
 }
 
 .offcanvas {
@@ -183,14 +204,18 @@ section { padding-block: var(--space-section); }
   color: var(--color-text-muted);
 }
 
+.project-content {
+  max-width: 45rem;
+  margin-inline: auto;
+}
+
 .project-open {
-  background: none;
-  border: 0;
-  padding: 0;
   color: inherit;
+  text-decoration: none;
   font: inherit;
   text-align: left;
 }
+.project-open:hover { color: inherit; }
 .project-open:focus-visible { outline: none; }
 .project-open:focus-visible::after {
   outline: 2px solid var(--color-accent);
@@ -198,12 +223,22 @@ section { padding-block: var(--space-section); }
   border-radius: var(--radius);
 }
 
+.h-project-section { font-size: 1.5rem; }
+
 .modal {
   --bs-modal-bg: var(--color-modal-gradient-bottom);
   --bs-modal-color: var(--color-text);
   --bs-modal-border-color: var(--color-secondary);
   --bs-modal-header-border-width: 0;
   --bs-modal-header-padding: 0.75rem 0.75rem;
+}
+
+.ex-project-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-image: linear-gradient(to bottom right, var(--color-modal-gradient-top), var(--color-modal-gradient-bottom));
+  background-color: var(--color-modal-gradient-bottom);
+  background-repeat: no-repeat;
 }
 
 .icon-modal-scroll-top { 
@@ -216,8 +251,41 @@ section { padding-block: var(--space-section); }
   height: 2rem;
 }
 
+.icon-home {
+  --icon: url("../images/house-fill.svg");
+}
+
 #projectModal .modal-content {
   background-image: linear-gradient(to bottom right, var(--color-modal-gradient-top), var(--color-modal-gradient-bottom));
+}
+
+.project-header {
+  background-color: color-mix(in srgb, var(--color-navbar-gradient-right) 85%, transparent);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.project-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 0.75rem;
+}
+
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--color-text);
+  font-size: 1.15rem;
+}
+
+.icon-link .icon {
+  width: 1.4em;
+  height: 1.4em;
+  translate: 0 -0.15em;
 }
 
 /* Social links */

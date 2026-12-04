@@ -6,11 +6,33 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="author" content="Christian González">
         <meta name="description" content="Software development, technical art, machine learning.">
-        <!-- add open graph tags -->     
+        
+        <meta property="og:title" content="Christian González | Portfolio">
+        <meta property="og:type" content="website">
+        <meta property="og:description" content="Software development and techincal art portfolio.">
+        <meta property="og:url" content="https://chrisalmonte.github.io/">
+        <!--meta property="og:image" content="https://chrisalmonte.github.io/images/og-image.jpg"-->
+        <!--meta property="og:image:alt" content="Preview of Christian González's portfolio"-->
+
         <!--link rel="icon" href="images/favicon.png" type="image/x-icon"-->
         <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
         <link rel="stylesheet" href="styles/style.css">
-        <title>Christian González - Portfolio</title>
+        <title>Christian González | Portfolio</title>
+
+        <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Christian González",
+            "url": "https://chrisalmonte.github.io/",
+            "jobTitle": "Software Developer and Technical Artist",
+            "description": "Software development, technical art and machine learning.",
+            "sameAs": [
+              "https://github.com/chrisalmonte",
+              "https://www.linkedin.com/in/chris-almonte"
+            ]
+          }
+          </script>
     </head>
 
     <body>
@@ -59,6 +81,7 @@
                     <div class="d-flex flex-wrap justify-content-center gap-2 mb-5" id="filters">
                         <button type="button" class="btn btn-filter active" data-filter="all" aria-pressed="true">All</button>
                         <button type="button" class="btn btn-filter" data-filter="app" aria-pressed="false">Apps</button>
+                        <button type="button" class="btn btn-filter" data-filter="tool" aria-pressed="false">Tools</button>
                         <button type="button" class="btn btn-filter" data-filter="cg" aria-pressed="false">CG</button>
                     </div>
 
@@ -71,8 +94,8 @@
                                     alt="Screenshot of the Interactive Brain app." loading="lazy">
                                 <div class="card-body">
                                     <h3 class="card-title h5">
-                                        <button type="button" class="project-open stretched-link" data-bs-toggle="modal"
-                                            data-bs-target="#projectModal" data-project="brain-app">Brain Anatomy Viewer</button>
+                                        <a href="projects/brain-app/brain-app.html" class="project-open stretched-link" data-bs-toggle="modal"
+                                            data-bs-target="#projectModal">Brain Anatomy Viewer</a>
                                     </h3>
                                     <p class="card-text">An educational web/desktop application.</p>
                                 </div>
@@ -82,7 +105,7 @@
                                     <span class="badge badge-tag">Unity</span>
                                 </div>
                             </article>
-                        </div>       
+                        </div>
                     </div>
                 </div>
             </section>
@@ -140,9 +163,10 @@
                         <button type="button" class="btn-round btn-round-light ms-auto" data-bs-dismiss="modal" aria-label="Close">
                             <span class="icon icon-close" aria-hidden="true"></span>
                         </button>                            
-                        </div>
+                    </div>
                     <div class="modal-body">
-                        <h2 class="modal-title text-center mb-5" id="projectModalTitle"></h2>
+                        <h2 class="modal-title text-center" id="projectModalTitle"></h2>
+                        <hr class="h-line">
                         <div id="projectModalBody"></div>
                     </div>
                 </div>

@@ -60,19 +60,23 @@
     if (!trigger) return;
 
     const card = trigger.closest('.project');
-    const name = trigger.dataset.project;
 
     titleEl.textContent = card.querySelector('.card-title').textContent.trim();
-    bodyEl.innerHTML = '<p class="text-muted">Loading…</p>';
+    bodyEl.innerHTML = '<p class="text-body-secondary">Loading…</p>';
     scrollEl.scrollTop = 0;
 
     controller?.abort();
     controller = new AbortController();
 
     try {
-      const response = await fetch(`projects/${name}/${name}.html`, { signal: controller.signal });
+      const response = await fetch(trigger.href, { signal: controller.signal });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      bodyEl.innerHTML = await response.text();
+
+      const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const content = doc.querySelector('.project-content');
+      if (!content) throw new Error('No .project-content found');
+
+      bodyEl.innerHTML = content.innerHTML;
     } catch (error) {
       if (error.name === 'AbortError') return;
       bodyEl.innerHTML = '<p>Error retrieving project information.</p>';
