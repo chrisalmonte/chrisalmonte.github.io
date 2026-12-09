@@ -296,6 +296,16 @@ section { padding-block: var(--space-section); }
   translate: 0 -0.15em;
 }
 
+/* Filter animation */
+.project {
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.project.is-hidden {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
 /* Social links */
 .social-link {
   display: inline-flex;
@@ -352,5 +362,9 @@ section { padding-block: var(--space-section); }
   }
   .card:hover {
     transform: none;
+  }
+
+  .project { 
+    transition: none; 
   }
 }
