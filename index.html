@@ -75,8 +75,9 @@
 
             <section id="portfolio" aria-labelledby="portfolio-title">
                 <div class="container">
-                    <h2 id="portfolio-title" class="text-center mb-5 pt-4">Portfolio</h2>
-                    <p class="text-center pb-3">Click on a project to read more about it and filter by category.</p>
+                    <h2 id="portfolio-title" class="text-center mb-4 pt-4">Portfolio</h2>
+                    <p class="text-center pb-3">Click on a project to read more about it or filter by category. 
+                        Links can also be opened in a separate tab.</p>
             
                     <div class="d-flex flex-wrap justify-content-center gap-2 mb-5" id="filters">
                         <button type="button" class="btn btn-filter active" data-filter="all" aria-pressed="true">All</button>
@@ -87,6 +88,27 @@
 
                     <!-- Cards -->
                     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">                        
+                        <!-- THESIS -->
+                        <div class="col project" data-category="tool cg">
+                            <article class="card h-100 position-relative">
+                                <img src="images/projects/brain-app/thumbnail.webp" class="card-img-top"
+                                    alt="Screenshot of the Interactive Brain app." loading="lazy">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="projects/brain-app/brain-app.html" class="project-open stretched-link" data-bs-toggle="modal"
+                                            data-bs-target="#projectModal">Speech-Driven Facial Animation</a>
+                                    </h3>
+                                    <p class="card-text">Master's thesis project.</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <span class="badge-separator" aria-hidden="true"></span>
+                                    <span class="badge badge-tag">Deep Learning</span>
+                                    <span class="badge badge-tag">Python</span>
+                                    <span class="badge badge-tag">C#</span>
+                                    <span class="badge badge-tag">Unity</span>
+                                </div>
+                            </article>
+                        </div>
                         <!-- BRAIN APP-->
                         <div class="col project" data-category="app">
                             <article class="card h-100 position-relative">
@@ -106,19 +128,79 @@
                                 </div>
                             </article>
                         </div>
+                        <!-- SHIELD -->
+                        <div class="col project" data-category="cg">
+                            <article class="card h-100 position-relative">
+                                <img src="images/projects/brain-app/thumbnail.webp" class="card-img-top"
+                                    alt="Screenshot of the Interactive Brain app." loading="lazy">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="projects/brain-app/brain-app.html" class="project-open stretched-link" data-bs-toggle="modal"
+                                            data-bs-target="#projectModal">Shield - Game Ready Rig</a>
+                                    </h3>
+                                    <p class="card-text">Character modelling, rigging and integration.</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <span class="badge-separator" aria-hidden="true"></span>
+                                    <span class="badge badge-tag">Maya</span>
+                                    <span class="badge badge-tag">Unreal Engine</span>
+                                    <span class="badge badge-tag">Substance Painter</span>
+                                </div>
+                            </article>
+                        </div>
+                        <!-- TETRIS -->
+                        <div class="col project" data-category="app">
+                            <article class="card h-100 position-relative">
+                                <img src="images/projects/brain-app/thumbnail.webp" class="card-img-top"
+                                    alt="Screenshot of the Interactive Brain app." loading="lazy">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="projects/brain-app/brain-app.html" class="project-open stretched-link" data-bs-toggle="modal"
+                                            data-bs-target="#projectModal">Evolving Tetris</a>
+                                    </h3>
+                                    <p class="card-text">A Tetris clone that transitions between eras.</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <span class="badge-separator" aria-hidden="true"></span>
+                                    <span class="badge badge-tag">C#</span>
+                                    <span class="badge badge-tag">Unity</span>
+                                    <span class="badge badge-tag">CS Paint</span>
+                                </div>
+                            </article>
+                        </div>
+                        <!-- FLAPPY -->
+                        <div class="col project" data-category="app">
+                            <article class="card h-100 position-relative">
+                                <img src="images/projects/brain-app/thumbnail.webp" class="card-img-top"
+                                    alt="Screenshot of the Interactive Brain app." loading="lazy">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="projects/brain-app/brain-app.html" class="project-open stretched-link" data-bs-toggle="modal"
+                                            data-bs-target="#projectModal">Synthwave Flappy Bird</a>
+                                    </h3>
+                                    <p class="card-text">Flappy Bird clone synced to the soundtrack.</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <span class="badge-separator" aria-hidden="true"></span>
+                                    <span class="badge badge-tag">C#</span>
+                                    <span class="badge badge-tag">Unity</span>
+                                    <span class="badge badge-tag">Maya</span>
+                                </div>
+                            </article>
+                        </div>
                     </div>
                 </div>
             </section>
             
             <section id="about" aria-labelledby="about-title">
                 <div class="container">
-                    <h2 id="about-title" class="text-center mb-5 pt-4">About</h2>
+                    <h2 id="about-title" class="text-center mb-4 pt-4">About</h2>
                 </div>
             </section>
 
             <section id="contact" aria-labelledby="contact-title">
                 <div class="container">
-                    <h2 id="contact-title" class="text-center mb-5 pt-4">Contact</h2>
+                    <h2 id="contact-title" class="text-center mb-4 pt-4">Contact</h2>
                     <p class="text-center fs-5">Happy to hear from you at:</p>
 
                     <div class="d-flex justify-content-center">  
@@ -128,7 +210,7 @@
                         </a>
                     </div>
 
-                    <ul class="social-links list-unstyled d-flex justify-content-center gap-3 mb-0 pb-3 mt-5">
+                    <ul class="social-links list-unstyled d-flex justify-content-center gap-3 mb-0 pb-3 mt-4">
                         <li>
                             <a href="https://www.linkedin.com/in/chris-almonte" class="social-link"
                             target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
@@ -159,10 +241,16 @@
                     <div class="modal-header">
                         <button type="button" class="btn-round btn-round-light" data-modal-action="top" aria-label="Scroll to top of project">
                             <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
-                        </button>                            
-                        <button type="button" class="btn-round btn-round-light ms-auto" data-bs-dismiss="modal" aria-label="Close">
-                            <span class="icon icon-close" aria-hidden="true"></span>
-                        </button>                            
+                        </button>
+                        <div class="ms-auto d-flex gap-2">
+                            <a class="btn-round btn-round-light btn-round-link" data-modal-action="open" target="_blank" rel="noopener noreferrer"
+                                aria-label="Open project page in a new tab">
+                                <span class="icon icon-new-tab" aria-hidden="true"></span>
+                            </a>
+                            <button type="button" class="btn-round btn-round-light ms-auto" data-bs-dismiss="modal" aria-label="Close">
+                                <span class="icon icon-close" aria-hidden="true"></span>
+                            </button>
+                        </div>                   
                     </div>
                     <div class="modal-body">
                         <h2 class="modal-title text-center" id="projectModalTitle"></h2>

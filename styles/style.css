@@ -169,13 +169,13 @@ section { padding-block: var(--space-section); }
 
 .btn-filter {
   --bs-btn-color: var(--color-text);
-  --bs-btn-border-color: var(--color-secondary);
+  --bs-btn-border-color: var(--color-primary);
   --bs-btn-hover-color: var(--color-text);
-  --bs-btn-hover-bg: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-secondary);
   --bs-btn-hover-border-color: var(--color-secondary);
   --bs-btn-active-color: var(--color-text);
-  --bs-btn-active-bg: var(--color-secondary);
-  --bs-btn-active-border-color: var(--color-accent);
+  --bs-btn-active-bg: var(--color-primary);
+  --bs-btn-active-border-color: var(--color-primary);
 }
 
 .card {
@@ -225,6 +225,8 @@ section { padding-block: var(--space-section); }
 
 .h-project-section { font-size: 1.5rem; }
 
+.ex-project-title { font-size: 2.3rem;}
+
 .modal {
   --bs-modal-bg: var(--color-modal-gradient-bottom);
   --bs-modal-color: var(--color-text);
@@ -241,7 +243,7 @@ section { padding-block: var(--space-section); }
   background-repeat: no-repeat;
 }
 
-.icon-modal-scroll-top { 
+.icon-modal-scroll-top {
   --icon: url("../images/chevron-double-up.svg");
 }
 
@@ -253,6 +255,12 @@ section { padding-block: var(--space-section); }
 
 .icon-home {
   --icon: url("../images/house-fill.svg");
+}
+
+.icon-new-tab {
+  --icon: url("../images/box-arrow-up-right.svg");
+  width: 1.2rem;
+  height: 1.2rem;
 }
 
 #projectModal .modal-content {
@@ -321,7 +329,8 @@ section { padding-block: var(--space-section); }
 
 /* Footer */
 .footer {
-    background: linear-gradient(180deg, var(--color-background-secondary), var(--color-background)); 
+  background: linear-gradient(to bottom, var(--color-background-secondary), var(--color-background)); 
+  padding-bottom: 0.3rem;
 }
 
 @media (max-width: 767.98px) {

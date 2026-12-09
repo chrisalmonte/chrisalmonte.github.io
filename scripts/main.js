@@ -60,10 +60,12 @@
     if (!trigger) return;
 
     const card = trigger.closest('.project');
+    const openEl = modalEl.querySelector('[data-modal-action="open"]');
 
     titleEl.textContent = card.querySelector('.card-title').textContent.trim();
     bodyEl.innerHTML = '<p class="text-body-secondary">Loading…</p>';
     scrollEl.scrollTop = 0;
+    openEl.href = trigger.href;
 
     controller?.abort();
     controller = new AbortController();
@@ -103,9 +105,10 @@
     if (!footer) return;
 
     card.dataset.category.split(' ').reverse().forEach(category => {
+      const specialLabels = { cg: 'CG' };
       const badge = document.createElement('span');
       badge.className = 'badge badge-category';
-      badge.textContent = category;
+      badge.textContent = specialLabels[category] ?? category;
       footer.prepend(badge);
     });
   });
