@@ -10,6 +10,7 @@
     --color-text-muted: #a5a5a5; 
     --color-background: #161314;
     --color-background-secondary: #282828;
+    --color-background-hero: #500404;
     --color-primary: #e04038;
     --color-secondary: #f08c28;
     --color-accent: #fcc432;
@@ -24,7 +25,7 @@
     --font-heading: var(--font-body);
     --font-heading-weight: 600;
 
-    --space-section: clamp(3rem, 8vw, 6rem);
+    --space-section: clamp(2.5rem, 7vw, 4.5rem);
     --radius: 0.5rem;
 
     --bs-body-font-family: var(--font-body);
@@ -111,7 +112,7 @@ section { padding-block: var(--space-section); }
 }
 
 /* Navbar */
-.icon-hamburger { --icon: url("../images/list.svg"); }
+.icon-hamburger { --icon: url("../images/icons/list.svg"); }
 
 .navbar {
   --bs-navbar-color: var(--color-text);
@@ -144,6 +145,38 @@ section { padding-block: var(--space-section); }
   --bs-offcanvas-transition: transform 0.17s ease-out;
   --bs-offcanvas-bg: color-mix(in srgb, var(--color-navbar-gradient-left) 85%, transparent);
   --bs-offcanvas-width: min(18rem, 80vw);
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--color-background);
+  padding-block: 3rem;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--color-background-hero);
+  background-image: url("../images/hero-banner.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: multiply;
+  /*-webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); */
+}
+
+.hero-title {
+  font-size: clamp(2rem, 1.2rem + 4vw, 3rem);
+}
+
+.hero-subtitle {
+  font-size: clamp(1.15rem, 0.8rem + 2vw, 1.7rem);
+  font-weight: 500;
+  color: var(--color-primary);
 }
 
 /* Portfolio */
@@ -244,21 +277,21 @@ section { padding-block: var(--space-section); }
 }
 
 .icon-modal-scroll-top {
-  --icon: url("../images/chevron-double-up.svg");
+  --icon: url("../images/icons/chevron-double-up.svg");
 }
 
 .icon-close {
-  --icon: url("../images/x.svg");
+  --icon: url("../images/icons/x.svg");
   width: 2rem;
   height: 2rem;
 }
 
 .icon-home {
-  --icon: url("../images/house-fill.svg");
+  --icon: url("../images/icons/house-fill.svg");
 }
 
 .icon-new-tab {
-  --icon: url("../images/box-arrow-up-right.svg");
+  --icon: url("../images/icons/box-arrow-up-right.svg");
   width: 1.2rem;
   height: 1.2rem;
 }
@@ -333,9 +366,9 @@ section { padding-block: var(--space-section); }
   height: 1.25em;
 }
 
-.icon-github   { --icon: url("../images/github.svg"); }
-.icon-linkedin { --icon: url("../images/linkedin.svg"); }
-.icon-mail { --icon: url("../images/envelope-fill.svg"); }
+.icon-github   { --icon: url("../images/icons/github.svg"); }
+.icon-linkedin { --icon: url("../images/icons/linkedin.svg"); }
+.icon-mail { --icon: url("../images/icons/envelope-fill.svg"); }
 
 /* Footer */
 .footer {
@@ -353,6 +386,12 @@ section { padding-block: var(--space-section); }
     font-size: 1.5rem;
     font-weight: 500;
     padding-block: 0.75rem;
+  }
+}
+
+@media (min-width: 2200px) {
+  .hero::before {
+    background-image: url("../images/hero-banner-large.webp");
   }
 }
 
