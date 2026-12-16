@@ -115,6 +115,8 @@ section { padding-block: var(--space-section); }
   color: var(--color-text);
 }
 
+.text-subdued { color: var(--color-text-muted); }
+
 /* Navbar */
 .icon-hamburger { --icon: url("../images/icons/list.svg"); }
 
@@ -365,8 +367,6 @@ section { padding-block: var(--space-section); }
 }
 
 .experience-body { min-width: 0; }
-
-.experience-date { color: var(--color-text-muted); }
 
 .icon-mortarboard { --icon: url("../images/icons/mortarboard-fill.svg"); }
 
