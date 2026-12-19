@@ -8,6 +8,7 @@
 :root {
     --color-text: #f3efef;
     --color-text-muted: #a5a5a5; 
+    --color-text-key: #d2c17a;
     --color-background: #161314;
     --color-background-secondary: #1a1a1a;
     --color-background-hero: #500404;
@@ -46,9 +47,7 @@ a:hover {color: var(--color-secondary);}
 
 section { padding-block: var(--space-section); }
 
-.alt-bg {
-  background-color: var(--color-background-secondary);
-}
+.alt-bg { background-color: var(--color-background-secondary); }
 
 .icon {
   width: 1.5rem;
@@ -63,6 +62,20 @@ section { padding-block: var(--space-section); }
   height: 1px;
   margin-bottom: 3rem;
   background: linear-gradient(to right, transparent, var(--color-text), transparent);
+}
+
+.caption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.text-subdued { color: var(--color-text-muted); }
+
+.text-keyword {
+  font-weight: 700;
+  color: var(--color-text-key);
 }
 
 /* Buttons */
@@ -115,8 +128,6 @@ section { padding-block: var(--space-section); }
   color: var(--color-text);
 }
 
-.text-subdued { color: var(--color-text-muted); }
-
 /* Navbar */
 .icon-hamburger { --icon: url("../images/icons/list.svg"); }
 
@@ -158,7 +169,7 @@ section { padding-block: var(--space-section); }
   position: relative;
   isolation: isolate;
   background-color: var(--color-background);
-  padding-block: 3rem;
+  padding-block: 3.5rem;
 }
 .hero::before {
   content: "";
@@ -262,7 +273,17 @@ section { padding-block: var(--space-section); }
   border-radius: var(--radius);
 }
 
-.h-project-section { font-size: 1.5rem; }
+.h-project-section {
+  font-size: 1.5rem;
+  margin-top: 3rem;
+  padding-bottom: 1rem;
+}
+
+.h-project-subsection { 
+  font-size: 1.2rem;
+  margin-top: 1.5rem;
+  padding-bottom: 0.5rem;
+}
 
 .ex-project-title { font-size: 2.3rem;}
 
@@ -317,6 +338,15 @@ section { padding-block: var(--space-section); }
   align-items: center;
   justify-content: space-between;
   padding-block: 0.75rem;
+}
+
+.project-band {
+  --band-bg: color-mix(in srgb, var(--color-background-secondary) 25%, transparent);
+  background-color: var(--band-bg);
+  box-shadow: 0 0 0 100vmax var(--band-bg);
+  clip-path: inset(0 -100vmax);
+  padding-block: 1.5rem;
+  margin-block: 1.5rem;
 }
 
 .icon-link {
