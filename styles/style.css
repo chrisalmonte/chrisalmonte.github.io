@@ -11,7 +11,7 @@
     --color-text-key: #f2e099;
     --color-background: #0b131d;
     --color-background-secondary: #060a13;
-    --color-background-hero: #0b131d;
+    --color-background-hero: #89073f;
     --color-primary: #fce2a4;
     --color-secondary: #287094;
     --color-accent: #4bdd9c;
@@ -309,7 +309,7 @@ section { padding-block: var(--space-section); }
 .modal {
   --bs-modal-bg: var(--color-modal-gradient-bottom);
   --bs-modal-color: var(--color-text);
-  --bs-modal-border-color: var(--color-secondary);
+  --bs-modal-border-color: var(--color-primary);
   --bs-modal-header-border-width: 0;
   --bs-modal-header-padding: 0.75rem 0.75rem;
 }
@@ -356,7 +356,7 @@ section { padding-block: var(--space-section); }
 }
 
 .project-band {
-  --band-bg: color-mix(in srgb, var(--color-background-secondary) 25%, transparent);
+  --band-bg: color-mix(in srgb, var(--color-background-secondary) 30%, transparent);
   background-color: var(--band-bg);
   box-shadow: 0 0 0 100vmax var(--band-bg);
   clip-path: inset(0 -100vmax);
