@@ -34,13 +34,14 @@
     --bs-body-bg: var(--color-background);
 }
 
-h1, h2, h3, h4, h5, h6 { 
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 { 
     font-family: var(--font-heading);
     font-weight: var(--font-heading-weight);
     color: var(--color-text);
 }
-h1 { font-size: clamp(2rem, 5vw + 1rem, 3.5rem); }
-h2 { font-size: clamp(1.5rem, 3vw + 1rem, 2.25rem); }
+h1, .h1 { font-size: clamp(2rem, 5vw + 1rem, 3.5rem); }
+h2, .h2 { font-size: clamp(1.5rem, 3vw + 1rem, 2.25rem); }
 
 a { color: var(--color-primary); }
 a:hover {color: var(--color-secondary);}
@@ -57,7 +58,7 @@ section { padding-block: var(--space-section); }
           mask: var(--icon) center / contain no-repeat;
 }
 
-.h-line {
+.divider {
   border: none;
   height: 1px;
   margin-bottom: 3rem;
@@ -69,6 +70,16 @@ section { padding-block: var(--space-section); }
   font-size: 0.9rem;
   text-align: center;
   color: var(--color-text-muted);
+}
+
+.title-section {
+  margin-bottom: 1.5rem;
+  padding-top: 1.5rem;
+}
+
+.title-subsection {
+  padding-bottom: 1.5rem;
+  padding-top: 1rem;
 }
 
 .text-subdued { color: var(--color-text-muted); }
@@ -273,19 +284,19 @@ section { padding-block: var(--space-section); }
   border-radius: var(--radius);
 }
 
-.h-project-section {
+.title-project-page { font-size: 2.3rem;}
+
+.title-project-section {
   font-size: 1.5rem;
   margin-top: 3rem;
   padding-bottom: 1rem;
 }
 
-.h-project-subsection { 
+.title-project-subsection { 
   font-size: 1.2rem;
   margin-top: 1.5rem;
   padding-bottom: 0.5rem;
 }
-
-.ex-project-title { font-size: 2.3rem;}
 
 .modal {
   --bs-modal-bg: var(--color-modal-gradient-bottom);
@@ -295,7 +306,7 @@ section { padding-block: var(--space-section); }
   --bs-modal-header-padding: 0.75rem 0.75rem;
 }
 
-.ex-project-page {
+.project-page {
   min-height: 100vh;
   min-height: 100dvh;
   background-image: linear-gradient(to bottom right, var(--color-modal-gradient-top), var(--color-modal-gradient-bottom));
@@ -303,9 +314,7 @@ section { padding-block: var(--space-section); }
   background-repeat: no-repeat;
 }
 
-.icon-modal-scroll-top {
-  --icon: url("../images/icons/chevron-double-up.svg");
-}
+.icon-modal-scroll-top { --icon: url("../images/icons/chevron-double-up.svg"); }
 
 .icon-close {
   --icon: url("../images/icons/x.svg");
@@ -313,9 +322,7 @@ section { padding-block: var(--space-section); }
   height: 2rem;
 }
 
-.icon-home {
-  --icon: url("../images/icons/house-fill.svg");
-}
+.icon-home { --icon: url("../images/icons/house-fill.svg"); }
 
 .icon-new-tab {
   --icon: url("../images/icons/box-arrow-up-right.svg");
@@ -387,7 +394,7 @@ section { padding-block: var(--space-section); }
   border-top: 1px solid var(--color-primary);
 }
 
-.experience-icon {
+.icon-experience {
   flex: 0 0 auto;
   width: 3rem;
   height: 3rem;
@@ -410,6 +417,7 @@ section { padding-block: var(--space-section); }
   width: 4rem;
   height: 4rem;
   color: var(--color-text);
+  border: 1px solid transparent;
   border-radius: var(--radius);
   transition: color 0.2s, border-color 0.2s;
 }
@@ -439,6 +447,7 @@ section { padding-block: var(--space-section); }
   padding-bottom: 0.3rem;
 }
 
+/* Media Queries */
 @media (max-width: 767.98px) {
   .offcanvas {    
     backdrop-filter: blur(3px);
@@ -451,7 +460,7 @@ section { padding-block: var(--space-section); }
     padding-block: 0.75rem;
   }
 
-  .experience-icon {
+  .icon-experience {
     width: 2.5rem;
     height: 2.5rem;
     margin-right: 0.2rem;

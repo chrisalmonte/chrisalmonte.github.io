@@ -29,7 +29,7 @@
   if (!grid || !moreBtn) return;
 
   const cards = [...grid.querySelectorAll('.project')];
-  const FADE = 200; //Mirrors CSS transition
+  const FADE = 200; //Same as CSS transition
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   let filter = 'all';
@@ -38,7 +38,7 @@
 
   const PREVIEW_ROWS = { mobile: 4, tablet: 3, desktop: 3 };
 
-  // Mirrors row-cols-1 row-cols-md-2 row-cols-lg-3
+  // Same as row-cols-1 row-cols-md-2 row-cols-lg-3
   function getLimit() {
     if (window.matchMedia('(min-width: 992px)').matches) return 3 * PREVIEW_ROWS.desktop;
     if (window.matchMedia('(min-width: 768px)').matches) return 2 * PREVIEW_ROWS.tablet;
@@ -169,12 +169,13 @@
 
 /* Category badges */
 (() => {
+  const specialLabels = { cg: 'CG' };
+  
   document.querySelectorAll('#portfolio .project').forEach(card => {
     const footer = card.querySelector('.card-footer');
     if (!footer) return;
 
     card.dataset.category.split(' ').reverse().forEach(category => {
-      const specialLabels = { cg: 'CG' };
       const badge = document.createElement('span');
       badge.className = 'badge badge-category';
       badge.textContent = specialLabels[category] ?? category;

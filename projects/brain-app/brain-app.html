@@ -9,12 +9,12 @@
 
     <title>Brain Anatomy Viewer | Christian González</title>
 
-    <link rel="canonical" href="https://yourusername.github.io/projects/brain-app/brain-app.html">
+    <link rel="canonical" href="https://chrisalmonte.github.io/projects/brain-app/brain-app.html">
     <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="/styles/style.css">
 </head>
 
-<body class="ex-project-page">
+<body class="project-page">
     <header class="project-header sticky-top">
         <div class="container">
             <a href="#top" class="btn-round btn-round-light btn-round-link" aria-label="Scroll to top of page">
@@ -28,11 +28,11 @@
     </header>
 
     <main class="container pb-5">
-        <h1 class="text-center pt-5 ex-project-title">Brain Anatomy Viewer</h1>
+        <h1 class="text-center pt-5 title-project-page">Brain Anatomy Viewer</h1>
         <h2 class="text-center visually-hidden">Project Description</h2>
-        <hr class="h-line">
+        <hr class="divider">
         <div class="project-content">
-            <h3 class="h-project-section text-center">About</h3>
+            <h3 class="title-project-section text-center">About</h3>
             <p class="text-start">
                 A desktop/web application designed as a learning tool that shows the brain divided into lobes and
                 displays information for each. Built in a team of 3 people alongside a 3D artist
@@ -42,7 +42,7 @@
             </p>
             <p class="text-start mb-0"><span class="text-keyword">Tools</span>: Unity 2020.1, C#</p>
             <div class="project-band">
-                <h3 class="h-project-section text-center mt-0">Demo Video</h3>
+                <h3 class="title-project-section text-center mt-0">Demo Video</h3>
                 <div class="ratio ratio-16x9 mb-3">
                     <iframe title="Demo video of Brain Viewer app"
                         src="https://player.vimeo.com/video/693665156?h=93d7c255e8&amp;autoplay=1&amp;loop=1&amp;muted=1"
@@ -50,8 +50,8 @@
                         allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
                 </div>
             </div>
-            <h3 class="h-project-section text-center">Featured Shaders</h3>
-            <h4 class="h-project-subsection text-center">Dissolving UI</h4>
+            <h3 class="title-project-section text-center">Featured Shaders</h3>
+            <h4 class="title-project-subsection text-center">Dissolving UI</h4>
             <div class="row g-4 py-3 align-items-center">
                 <div class="col-md-4">
                     <p>
@@ -77,16 +77,17 @@
                     poster="/images/projects/brain-app/ui-dissolve-alt-1-poster.webp"
                     aria-label="Video of a UI Dissolve shader variant">
                     <source src="/videos/projects/brain-app/ui-dissolve-alt-1.webm" type="video/webm">
+                    <source src="/videos/projects/brain-app/ui-dissolve-alt-1.mp4" type="video/mp4">
                     Unsupported media type.
                     </video>
                 </div>
                 <figcaption class="caption">Variant of the same shader.</figcaption>
             </figure>
-            <h4 class="h-project-subsection text-center">Lobe Highlight</h4>
+            <h4 class="title-project-subsection text-center">Lobe Highlight</h4>
             <div class="row g-4 py-3 align-items-center">
                 <div class="col-md-4">
                     <p>
-                        The brain is a single model and the shader alternates between different emmisive masks to highlight the
+                        The brain is a single model and the shader alternates between different emissive masks to highlight the
                         selected lobe. It supports multiple albedo maps using a texture array.
                     </p>
                 </div>
@@ -96,35 +97,37 @@
                             poster="/images/projects/brain-app/lobe-shader-poster.webp"
                             aria-label="Video of lobe highlight shader">
                             <source src="/videos/projects/brain-app/lobe-shader.webm" type="video/webm">
+                            <source src="/videos/projects/brain-app/lobe-shader.mp4" type="video/mp4">
                             Unsupported media type.
                         </video>
                     </div>
                 </div>
             </div>
-            <h4 class="h-project-subsection text-center">Skull Dissolve</h4>
+            <h4 class="title-project-subsection text-center">Dissolving Skull</h4>
             <div class="row g-4 py-3 align-items-center">
                 <div class="col-md-4">
                     <p>
-                        A lit version of the "UI Dissolve" shader, which uses an albedo map instead of a procedural
-                        pattern,
-                        with added support for normal and roughness maps.
+                        A lit version of the "Dissolving UI" shader, which uses an albedo map instead of a procedural
+                        pattern, with added support for normal and roughness maps.
                     </p>
                 </div>
                 <div class="col-md-8">
                     <div class="ratio ratio-16x9">
-                        <iframe title="Demo of the Skull Dissolve shader"
+                        <iframe title="Demo of the Dissolving Skull shader"
                             src="https://player.vimeo.com/video/1256631817?h=2b2806956a&amp;autoplay=0&amp;loop=1&amp;muted=1"
                             referrerpolicy="strict-origin-when-cross-origin" style="border:0" loading="lazy"
                             allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
                     </div>
                 </div>
             </div>
-            <h3 class="h-project-section text-center">Try the App</h3>
-            <div class="d-flex justify-content-center">
-                <iframe frameborder="0" src="https://itch.io/embed/1460629?border_width=2&amp;dark=true" width="554"
-                    height="169">
-                    <a href="https://chrisalmonte.itch.io/brainanatomy">Brain Anatomy Viewer by chrisalmonte</a>
-                </iframe>
+            <div class="project-band">
+                <h3 class="title-project-section text-center mt-0">Try the App</h3>
+                <div class="d-flex justify-content-center">
+                    <iframe frameborder="0" src="https://itch.io/embed/1460629?border_width=2&amp;dark=true" width="554"
+                        height="169">
+                        <a href="https://chrisalmonte.itch.io/brainanatomy">Brain Anatomy Viewer by chrisalmonte</a>
+                    </iframe>
+                </div>
             </div>
         </div>
     </main>
