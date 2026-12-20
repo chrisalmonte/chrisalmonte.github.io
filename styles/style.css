@@ -7,20 +7,19 @@
 
 :root {
     --color-text: #f3efef;
-    --color-text-muted: #a5a5a5; 
-    --color-text-key: #d2c17a;
-    --color-background: #161314;
-    --color-background-secondary: #1a1a1a;
-    --color-background-hero: #500404;
-    --color-primary: #e04038;
-    --color-secondary: #f08c28;
-    --color-accent: #fcc432;
-    --color-card-badge-category: #910f08;
-    --color-card-badge-tag: #4c5358;
-    --color-modal-gradient-top: #513f31;
-    --color-modal-gradient-bottom: #333443;
-    --color-navbar-gradient-left: #e04038;
-    --color-navbar-gradient-right: #282828;
+    --color-text-muted: #b0b0b0; 
+    --color-text-key: #f2e099;
+    --color-background: #0b131d;
+    --color-background-secondary: #060a13;
+    --color-background-hero: #0b131d;
+    --color-primary: #fce2a4;
+    --color-secondary: #287094;
+    --color-accent: #4bdd9c;
+    --color-card-badge-category: #236180;
+    --color-card-badge-tag: #4a4643;
+    --color-modal-gradient-top: #262e34;
+    --color-modal-gradient-bottom: #3e4237;
+    --color-navbar: #0c0b0b;
 
     --font-body: "Inter", system-ui, sans-serif;
     --font-heading: var(--font-body);
@@ -44,7 +43,7 @@ h1, .h1 { font-size: clamp(2rem, 5vw + 1rem, 3.5rem); }
 h2, .h2 { font-size: clamp(1.5rem, 3vw + 1rem, 2.25rem); }
 
 a { color: var(--color-primary); }
-a:hover {color: var(--color-secondary);}
+a:hover {color: var(--color-accent);}
 
 section { padding-block: var(--space-section); }
 
@@ -148,13 +147,20 @@ section { padding-block: var(--space-section); }
   --bs-navbar-brand-hover-color: var(--color-accent);
   --bs-navbar-hover-color: var(--color-accent);
 
-  background: linear-gradient(to right, var(--color-navbar-gradient-left), var(--color-navbar-gradient-right));
   box-shadow: 0 2px 12px color-mix(in srgb, black 50%, transparent);
+}
+.navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--color-navbar) 85%, transparent);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 
 .navbar-nav .nav-link:active {
-  color: var(--color-primary);
-  text-shadow: 0 0 3px color-mix(in srgb, var(--color-primary) 90%, transparent);
+  color: var(--color-accent);
 }
 
 .navbar-brand:focus {
@@ -167,11 +173,13 @@ section { padding-block: var(--space-section); }
 
 .nav-link {
   font-weight: 500;
+  font-size: 1.15rem;
 }
 
 .offcanvas {
   --bs-offcanvas-transition: transform 0.17s ease-out;
-  --bs-offcanvas-bg: color-mix(in srgb, var(--color-navbar-gradient-left) 85%, transparent);
+  --bs-offcanvas-bg: color-mix(in srgb, var(--color-navbar) 85%, transparent);
+  --bs-offcanvas-border-color: color-mix(in srgb, var(--color-text) 50%, transparent);
   --bs-offcanvas-width: min(18rem, 80vw);
 }
 
@@ -230,13 +238,13 @@ section { padding-block: var(--space-section); }
 
 .btn-filter {
   --bs-btn-color: var(--color-text);
-  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-border-color: var(--color-secondary);
   --bs-btn-hover-color: var(--color-text);
   --bs-btn-hover-bg: var(--color-secondary);
   --bs-btn-hover-border-color: var(--color-secondary);
   --bs-btn-active-color: var(--color-text);
-  --bs-btn-active-bg: var(--color-primary);
-  --bs-btn-active-border-color: var(--color-primary);
+  --bs-btn-active-bg: var(--color-secondary);
+  --bs-btn-active-border-color: var(--color-secondary);
 }
 
 .card {
@@ -247,7 +255,7 @@ section { padding-block: var(--space-section); }
 .card:hover {
   transform: translateY(-8px);
   border-color: var(--color-accent);
-  box-shadow: 0 0 15px 5px color-mix(in srgb, var(--color-accent) 30%, transparent);
+  box-shadow: 0 0 15px 5px color-mix(in srgb, var(--color-accent) 60%, transparent);
 }
 
 .card-footer {
@@ -335,7 +343,7 @@ section { padding-block: var(--space-section); }
 }
 
 .project-header {
-  background-color: color-mix(in srgb, var(--color-navbar-gradient-right) 85%, transparent);
+  background-color: color-mix(in srgb, var(--color-navbar) 85%, transparent);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
 }
@@ -423,8 +431,8 @@ section { padding-block: var(--space-section); }
 }
 .social-link:hover,
 .social-link:focus-visible {
-  color: var(--color-secondary);
-  border: 1px solid var(--color-secondary);
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
 }
 
 .social-link-icon {
