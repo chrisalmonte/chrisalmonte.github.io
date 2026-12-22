@@ -1,55 +1,108 @@
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="dark">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="An educational desktop and web application that shows the brain divided into lobes.">
-        
-        <title>Brain Anatomy Viewer | Christian González</title>
-        
-        <link rel="canonical" href="https://yourusername.github.io/projects/brain-app/brain-app.html">
-        <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="/styles/style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A Tetris version where the UI and style constantly changes.">
 
-    <body class="ex-project-page">
-        <header class="project-header sticky-top">
-            <div class="container">
-                <a href="#top" class="btn-round btn-round-light btn-round-link" aria-label="Scroll to top of page">
-                    <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
-                </a>
-                <a href="/#portfolio" class="icon-link fw-medium pt-1">
-                    <span class="icon icon-home" aria-hidden="true"></span>
-                    <span>Full Portfolio</span>
-                </a>
-            </div>
-        </header>
+    <title>Evolving Tetris | Christian González</title>
 
-        <main class="container pb-5">
-            <h1 class="text-center pt-5">Brain Anatomy Viewer</h1>
-            <h2 class="text-center visually-hidden">Project Description</h2>
-            <hr class="h-line">
-            <div class="project-content">
-                <h3 class="h-project-section text-center pb-3">About</h3>
-                <p class="text-start">A desktop/web application meant as a learning tool. It shows the brain divided into lobes and
-                    displays their
-                    information accordingly.</p>
-                <h3 class="h-project-section text-center mt-5 pb-3">Demo Video</h3>
+    <link rel="canonical" href="https://chrisalmonte.github.io/projects/evolving-tetris/evolving-tetris.html">
+    <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+
+<body class="project-page">
+    <header class="project-header sticky-top">
+        <div class="container">
+            <a href="#top" class="btn-round btn-round-light btn-round-link" aria-label="Scroll to top of page">
+                <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
+            </a>
+            <a href="/#portfolio" class="icon-link fw-medium pt-1">
+                <span class="icon icon-home" aria-hidden="true"></span>
+                <span>Full Portfolio</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="container pb-5">
+        <h1 class="text-center pt-5 title-project-page">Evolving Tetris</h1>
+        <h2 class="text-center visually-hidden">Project Description</h2>
+        <hr class="divider">
+        <div class="project-content">
+            <h3 class="title-project-section text-center">About</h3>
+            <p class="text-start">
+                A personal project made for fun. It's Tetris, but the UI constantly "evolves", 
+                revisiting some of the most popular versions of the game throughout history and combining them later on.
+                Deployed as a desktop application.
+            </p>
+            <p class="text-start mb-0"><span class="text-keyword">Tools</span>: Unity 2020.1, C#, Clip Studio Paint 1.4</p>
+            <div class="project-band">
+                <h3 class="title-project-section text-center mt-0">Demo Video</h3>
                 <div class="ratio ratio-16x9 mb-3">
-                    <iframe title="Demo video of Brain Viewer app"
-                        src="https://player.vimeo.com/video/693665156?h=93d7c255e8&amp;autoplay=1&amp;loop=1&amp;muted=1"
+                    <iframe title="Demo video of Evolving Tetris"
+                        src="https://player.vimeo.com/video/1256897262?autoplay=0&amp;muted=1;loop=0"
                         referrerpolicy="strict-origin-when-cross-origin" style="border:0" loading="lazy"
                         allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
                 </div>
-                <h3 class="h-project-section text-center mt-5 pb-3">Try the App (Desktop Recommended)</h3>
-                <div class="d-flex justify-content-center">
-                    <iframe frameborder="0" src="https://itch.io/embed/1460629?border_width=2&amp;dark=true" width="554"
-                        height="169">
-                        <a href="https://chrisalmonte.itch.io/brainanatomy">Brain Anatomy Viewer by chrisalmonte</a>
-                    </iframe>
+            </div>
+
+            <h3 class="title-project-section text-center">Transition Tool</h3>
+            <p>
+               A tool for the Unity editor was made to streamline the design and programming of the transition sequences between the
+               versions of the game. Each sequence is saved as a file so it can be easily reused.
+            </p>
+            <p>
+                It features controls for defining values such as timings, speed, step and key tiles, which made it easier to create and tweak varied
+                transitions and even theme combinations.
+            </p>
+            <div class="ratio ratio-16x9">
+                <iframe title="Demo of the Evolving Tetris transition tool."
+                    src="https://player.vimeo.com/video/1256898818?autoplay=0&amp;muted=1;loop=0"
+                    referrerpolicy="strict-origin-when-cross-origin" style="border:0" loading="lazy"
+                    allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+            </div>
+            
+            <h3 class="title-project-section text-center">Asset and UI Design</h3>
+            <div class="row g-4 py-3 align-items-center">
+                <div class="col-md-6">
+                    <p>The different themes are inspired by:</p>
+                    <ul>
+                        <li>Original Elektronika 60</li>
+                        <li>NES</li>
+                        <li>Gameboy</li>
+                        <li>Modern Versions</li>
+                    </ul>                    
+                    <p>Tetrominoes (pieces) are made up of a single repeating sprite and the modern theme includes a working 
+                        ghost piece feature, as well as a dynamic background.</p>
+                    <p>All sprites and backgrounds were illustrated using Clip Studio Paint.</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="/images/projects/evolving-tetris/tetrominos.webp" alt="Image of the tetrominos."
+                    class="img-fluid" width="1200" height="1500" loading="lazy">
                 </div>
             </div>
-        </main>
-    </body>
+            <div class="row g-4 py-3 align-items-center">
+                <div class="col-md-6">
+                    <img src="/images/projects/evolving-tetris/era-showcase-1.webp" alt="Image of the Elektronika 60 and NES UI themes."
+                    class="img-fluid mt-4" width="620" height="720" loading="lazy">
+                </div>
+                <div class="col-md-6">
+                    <img src="/images/projects/evolving-tetris/era-showcase-2.webp" alt="Image of the Gameboy and Modern UI themes."
+                    class="img-fluid mt-4" width="620" height="720" loading="lazy">
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="text-center">
+        <div class="footer">
+            <p class="pt-4 pb-2">© Christian González 2026</p>
+        </div>
+    </footer>
+</body>
+
 </html>
