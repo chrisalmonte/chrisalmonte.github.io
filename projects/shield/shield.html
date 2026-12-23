@@ -1,55 +1,271 @@
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="dark">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="An educational desktop and web application that shows the brain divided into lobes.">
-        
-        <title>Brain Anatomy Viewer | Christian González</title>
-        
-        <link rel="canonical" href="https://yourusername.github.io/projects/brain-app/brain-app.html">
-        <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="/styles/style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Character modeling, rigging and integration.">
 
-    <body class="ex-project-page">
-        <header class="project-header sticky-top">
-            <div class="container">
-                <a href="#top" class="btn-round btn-round-light btn-round-link" aria-label="Scroll to top of page">
-                    <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
-                </a>
-                <a href="/#portfolio" class="icon-link fw-medium pt-1">
-                    <span class="icon icon-home" aria-hidden="true"></span>
-                    <span>Full Portfolio</span>
-                </a>
-            </div>
-        </header>
+    <title>Shield - Game Ready Character | Christian González</title>
 
-        <main class="container pb-5">
-            <h1 class="text-center pt-5">Brain Anatomy Viewer</h1>
-            <h2 class="text-center visually-hidden">Project Description</h2>
-            <hr class="h-line">
-            <div class="project-content">
-                <h3 class="h-project-section text-center pb-3">About</h3>
-                <p class="text-start">A desktop/web application meant as a learning tool. It shows the brain divided into lobes and
-                    displays their
-                    information accordingly.</p>
-                <h3 class="h-project-section text-center mt-5 pb-3">Demo Video</h3>
-                <div class="ratio ratio-16x9 mb-3">
-                    <iframe title="Demo video of Brain Viewer app"
-                        src="https://player.vimeo.com/video/693665156?h=93d7c255e8&amp;autoplay=1&amp;loop=1&amp;muted=1"
-                        referrerpolicy="strict-origin-when-cross-origin" style="border:0" loading="lazy"
-                        allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+    <link rel="canonical" href="https://chrisalmonte.github.io/projects/shield/shield.html">
+    <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+
+<body class="project-page">
+    <header class="project-header sticky-top">
+        <div class="container">
+            <a href="#top" class="btn-round btn-round-light btn-round-link" aria-label="Scroll to top of page">
+                <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
+            </a>
+            <a href="/#portfolio" class="icon-link fw-medium pt-1">
+                <span class="icon icon-home" aria-hidden="true"></span>
+                <span>Full Portfolio</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="container pb-5">
+        <h1 class="text-center pt-5 title-project-page">Shield - Game Ready Character</h1>
+        <h2 class="text-center visually-hidden">Project Description</h2>
+        <hr class="divider">
+        <div class="project-content">
+            <h3 class="title-project-section text-center">About</h3>
+            <p>
+                Production of a 3D character based on concept art of an unused character from the videogame <cite>Astral Chain</cite>. 
+                Fully modeled, rigged, animated and integrated into Unreal Engine 4, where physics and interactivity were added.
+            </p>
+            <p>
+                Gameplay and animations were inspired by the concept art as well as the characters that were included 
+                in the final game. The original concept art can be found in
+                <a href="https://www.platinumgames.com/official-blog/wp-content/uploads/sites/2/2019/08/AC_kimura_K6jtCasN_10.png" 
+                target="_blank" rel="noopener noreferrer">
+                Platinum Games' official blog entry</a>.
+            </p>
+            <p class="text-start mb-0"><span class="text-keyword">Tools</span>:
+                Autodesk Maya | Unreal Engine 4 | Substance Painter | ZBrush
+            </p>
+            
+            <div class="project-band pb-1">
+                <figure class="mx-auto" style="max-width: 550px;">
+                    <div class="ratio ratio-16x9">
+                        <video autoplay controls muted loop playsinline preload="metadata"
+                            poster="/images/projects/shield/anim-idle-front-poster.webp"
+                            aria-label="Video of the character's in-engine idle animation.">
+                            <source src="/videos/projects/shield/anim-idle-front.webm" type="video/webm">
+                            <source src="/videos/projects/shield/anim-idle-front.mp4" type="video/mp4">
+                            Unsupported media type.
+                        </video>
+                    </div>
+                    <figcaption class="caption">In-engine idle animation.</figcaption>
+                </figure>
+            </div>
+            
+            <h3 class="title-project-section text-center">In-game Actions</h3>
+            <div class="row g-4 py-3 align-items-center pb-0">
+                <div class="col-md-5">
+                    <p>
+                        Using Blueprints, a 4-hit combo system was implemented. The next attack in the sequence is triggered if 
+                        the button is pressed during the time window. Inputs pressed within each attack's combo window chain 
+                        directly into the next hit animation, while missed inputs trigger a dedicated exit transition back to idle.
+                    </p>
+                    <p>
+                        A defensive action was added as well, where the 4 shields are combined to form a bigger one for as long
+                        as the user keeps the button pressed. 
+                    </p>
+                    <p>
+                        Physics were added to the tail too, so that it naturally interacts with the environment and responds to the
+                        character's own actions. 
+                    </p>
                 </div>
-                <h3 class="h-project-section text-center mt-5 pb-3">Try the App (Desktop Recommended)</h3>
-                <div class="d-flex justify-content-center">
-                    <iframe frameborder="0" src="https://itch.io/embed/1460629?border_width=2&amp;dark=true" width="554"
-                        height="169">
-                        <a href="https://chrisalmonte.itch.io/brainanatomy">Brain Anatomy Viewer by chrisalmonte</a>
-                    </iframe>
+                <div class="col-md-7">
+                    <figure>
+                        <div class="ratio ratio-16x9">
+                            <video controls muted playsinline preload="metadata"
+                                poster="/images/projects/shield/combo-poster.webp"
+                                aria-label="Video of the character's attack combo">
+                                <source src="/videos/projects/shield/combo.webm" type="video/webm">
+                                <source src="/videos/projects/shield/combo.mp4" type="video/mp4">
+                                Unsupported media type.
+                            </video>
+                        </div>
+                        <figcaption class="caption">4-hit combo</figcaption>
+                    </figure>
+                    <figure class="pt-2">
+                        <div class="ratio ratio-16x9">
+                            <video controls muted playsinline preload="metadata"
+                                poster="/images/projects/shield/protect-poster.webp"
+                                aria-label="Video of the character's defense action">
+                                <source src="/videos/projects/shield/protect.webm" type="video/webm">
+                                <source src="/videos/projects/shield/protect.mp4" type="video/mp4">
+                                Unsupported media type.
+                            </video>
+                        </div>
+                        <figcaption class="caption">Defense</figcaption>
+                    </figure>
                 </div>
             </div>
-        </main>
-    </body>
+
+            
+            <h3 class="title-project-section text-center">Modeling Process</h3>
+            <p>
+                A base mesh for the main body was modeled in Maya, then brought into ZBrush to add and sculpt details. The final mesh
+                was then retopologized and UV unwrapped in Maya. Material set and normal baking were done in Substance Painter. The collar and shields
+                were fully modeled in Maya and textured in Substance as well.
+            </p>
+            <div class="row g-4 py-3 align-items-center">
+                <div class="col-md-6">
+                    <img src="/images/projects/shield/tpose-front-gray.webp" alt="Image of the untextured model's front."
+                    class="img-fluid" width="800" height="800" loading="lazy">
+                </div>
+                <div class="col-md-6">
+                    <img src="/images/projects/shield/tpose-34-back-gray.webp" alt="Image of the untextured model's back."
+                    class="img-fluid" width="800" height="800" loading="lazy">
+                </div>
+            </div>
+            <div class="row g-4 py-3 align-items-center">
+                <div class="col-md-6">
+                    <img src="/images/projects/shield/tpose-34-front-textures.webp" alt="Image of the model's front."
+                    class="img-fluid" width="800" height="800" loading="lazy">
+                </div>
+                <div class="col-md-6">
+                    <img src="/images/projects/shield/tpose-34-back-textures.webp" alt="Image of the model's back."
+                    class="img-fluid" width="800" height="800" loading="lazy">
+                </div>
+            </div>
+
+            <h4 class="title-project-subsection text-center">Character Wireframe</h4>
+            <div id="shield-wireframe-gallery" class="carousel slide carousel-outside-indicators" role="region"
+                aria-label="Screenshots of the model's wireframe" aria-roledescription="carousel">
+            
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="/images/projects/shield/wf-front.webp"
+                            alt="Screenshot of the character's wireframe from the front" width="1920" height="1080">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/wf-left.webp"
+                            alt="Screenshot of the character's wireframe from the left" width="1920" height="1080" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/wf-back.webp"
+                            alt="Screenshot of the character's wireframe from the back" width="1920" height="1080" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/wf-right.webp"
+                            alt="Screenshot of the character's wireframe from the right" width="1920" height="1080" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/wf-tail-top.webp"
+                            alt="Screenshot of the character's wireframe from the top" width="1920" height="1080" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/wf-tail-bottom.webp"
+                            alt="Screenshot of the character's wireframe from the bottom" width="1920" height="1080" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/wf-front-nocollar.webp"
+                            alt="Screenshot of the character's wireframe from the front without accessories" width="1920" height="1080" loading="lazy">
+                    </div>
+                </div>
+            
+                <button class="carousel-control-prev" type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide-to="0" class="active" 
+                    aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                    <button type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                    <button type="button" data-bs-target="#shield-wireframe-gallery" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                </div>
+            </div>
+
+            <h4 class="title-project-subsection text-center pt-3">Shields</h4>
+            <div id="shield-shields-gallery" class="carousel slide carousel-outside-indicators" role="region"
+                aria-label="Screenshots of the character's accessories" aria-roledescription="carousel">
+            
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="/images/projects/shield/shield-1.webp"
+                            alt="Screenshot of the first shield" width="1280" height="720">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/shield-1-wf.webp"
+                            alt="Screenshot of the first shield's wireframe" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/shield-2.webp"
+                            alt="Screenshot of the second shield" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/shield-2-wf.webp"
+                            alt="Screenshot of the second shield's wireframe" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/shield-3.webp"
+                            alt="Screenshot of the third shield" width="1280" height="720" loading="lazy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/projects/shield/shield-3-wf.webp"
+                            alt="Screenshot of the third shield's wireframe" width="1280" height="720" loading="lazy">
+                    </div>
+                </div>
+            
+                <button class="carousel-control-prev" type="button" data-bs-target="#shield-shields-gallery" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#shield-shields-gallery" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#shield-shields-gallery" data-bs-slide-to="0" class="active" 
+                    aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#shield-shields-gallery" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#shield-shields-gallery" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#shield-shields-gallery" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#shield-shields-gallery" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                    <button type="button" data-bs-target="#shield-shields-gallery" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                </div>
+            </div>
+            
+            <div class="project-band">
+                <h3 class="title-project-section text-center mt-0">Turnaround</h3>
+                <div class="ratio ratio-16x9 mx-auto" style="max-width: 500px;">
+                    <video controls muted loop playsinline preload="metadata"
+                    poster="/images/projects/shield/anim-idle-front-poster.webp"
+                    aria-label="Video of a turnaround of the model.">
+                    <source src="/videos/projects/shield/turnaround.webm" type="video/webm">
+                    <source src="/videos/projects/shield/turnaround.mp4" type="video/mp4">
+                    Unsupported media type.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center">
+        <div class="footer">
+            <p class="pt-4 pb-2">© Christian González 2026</p>
+        </div>
+    </footer>
+
+    <!--for the carousel -->
+    <script src="/lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
 </html>

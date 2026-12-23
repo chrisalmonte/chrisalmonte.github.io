@@ -381,6 +381,43 @@ section { padding-block: var(--space-section); }
   translate: 0 -0.15em;
 }
 
+/* Carousels */
+.carousel-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon { 
+  background-color: color-mix(in srgb, black 40%, transparent); 
+  border-radius: 50%; 
+  background-size: 60%; 
+}
+
+.carousel-indicators {
+  --bs-carousel-indicator-active-bg: var(--color-text);
+  width: fit-content;
+  margin-inline: auto;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background-color: color-mix(in srgb, black 50%, transparent);
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 0.6rem;
+  height: 0.6rem;
+  margin: 0;
+  border: 0.4rem solid transparent;
+  border-radius: 50%;
+  background-clip: padding-box;
+}
+
+.carousel-outside-indicators .carousel-indicators {
+  position: static;
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+
 /* Filter animation */
 .project {
   transition: transform 0.2s ease, opacity 0.2s ease;

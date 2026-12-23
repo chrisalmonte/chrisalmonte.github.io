@@ -148,6 +148,7 @@
       if (!content) throw new Error('No .project-content found');
 
       bodyEl.innerHTML = content.innerHTML;
+      bodyEl.querySelectorAll('.carousel').forEach(el => bootstrap.Carousel.getOrCreateInstance(el));
     } catch (error) {
       if (error.name === 'AbortError') return;
       bodyEl.innerHTML = '<p>Error retrieving project information.</p>';
