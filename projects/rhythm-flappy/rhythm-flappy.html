@@ -34,8 +34,10 @@
         <div class="project-content">
             <h3 class="title-project-section text-center">About</h3>
             <p class="text-start">
-                A school project. A twist on the original mobile game <cite>Flappy Bird</cite> in which the pipes' behavior changes 
-                according to the soundtrack's mood. Depolyed as a Windows 10 application.
+                A school project and a twist on the game <cite>Flappy Bird</cite>, where the user makes a bird
+                flap its wings to avoid falling or crashing into incoming pipes. In this version the obstacle
+                behavior, such as speed, spawn frequency and type, changes according to the soundtrack's mood. 
+                Deployed as a Windows 10 application.
             </p>
             <p class="text-start mb-0"><span class="text-keyword">Tools</span>: 
                 Unity | C# | Clip Studio Paint
@@ -50,33 +52,142 @@
                 </div>
             </div>
 
-            <h3 class="title-project-section text-center">Modeling</h3>
+            <h3 class="title-project-section text-center">Gameplay</h3>
             <p>
-               The models were created and rigged using Maya. The idea for the bird was for it to look rather
-               silly and cartoony.
+                The birds flight height depends on how long the player holds the spacebar, but the forces
+                acting on it change with each soundtrack section to better adjust to the current obstacle density and behavior.
+            </p>
+            <p>
+                Besides the classic static pipes, the following variations are introduced:
             </p>
             <div class="row g-4 py-3 align-items-center">
                 <div class="col-md-6">
-                    
+                    <p>
+                        Cyan pipes move up and down at varying speeds.
+                    </p>
                 </div>
                 <div class="col-md-6">
-                    
+                    <div class="ratio ratio-16x9 mx-auto" style="max-width: 500px;">
+                        <video autoplay controls muted loop playsinline preload="metadata"
+                            poster="/images/projects/rhythm-flappy/obstacle-poster.webp"
+                            aria-label="Video of cyan pipes behavior">
+                            <source src="/videos/projects/rhythm-flappy/obstacle-cyan.webm" type="video/webm">
+                            <source src="/videos/projects/rhythm-flappy/obstacle-cyan.mp4" type="video/mp4">
+                            Unsupported media type.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 py-3 align-items-center">
+                <div class="col-md-6">
+                    <p>
+                        Yellow pipes flip, so the player must try to crash into them to avoid them.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="ratio ratio-16x9 mx-auto" style="max-width: 500px;">
+                        <video autoplay controls muted loop playsinline preload="metadata"
+                            poster="/images/projects/rhythm-flappy/obstacle-poster.webp"
+                            aria-label="Video of yellow pipes behavior">
+                            <source src="/videos/projects/rhythm-flappy/obstacle-yellow.webm" type="video/webm">
+                            <source src="/videos/projects/rhythm-flappy/obstacle-yellow.mp4" type="video/mp4">
+                            Unsupported media type.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 py-3 align-items-center">
+                <div class="col-md-6">
+                    <p>
+                        Green pippes approach horizontally and turn to either side randomly as they get closer. 
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="ratio ratio-16x9 mx-auto" style="max-width: 500px;">
+                        <video autoplay controls muted loop playsinline preload="metadata"
+                            poster="/images/projects/rhythm-flappy/obstacle-poster.webp"
+                            aria-label="Video of green pipes behavior">
+                            <source src="/videos/projects/rhythm-flappy/obstacle-green.webm" type="video/webm">
+                            <source src="/videos/projects/rhythm-flappy/obstacle-green.mp4" type="video/mp4">
+                            Unsupported media type.
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="title-project-section text-center">Models</h3>
+            <p>
+               The bird and pipe models were created using Maya. The bird model was also rigged and animated in Maya, with a silly
+               and cartoony style in mind.
+            </p>
+            <div class="row g-4 py-1 align-items-center">
+                <div class="col-md-6">
+                    <figure class="pt-2 pb-3">
+                        <div class="ratio ratio-16x9 mx-auto" style="max-width: 500px;">
+                            <video autoplay controls muted loop playsinline preload="metadata"
+                                poster="/images/projects/rhythm-flappy/anim-fly-poster.webp"
+                                aria-label="Video of the birds flapping animation.">
+                                <source src="/videos/projects/rhythm-flappy/anim-fly.webm" type="video/webm">
+                                <source src="/videos/projects/rhythm-flappy/anim-fly.mp4" type="video/mp4">
+                                Unsupported media type.
+                            </video>
+                        </div>
+                        <figcaption class="caption">Flapping animation</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-6">
+                    <figure class="pt-2 pb-3">
+                        <div class="ratio ratio-16x9 mx-auto" style="max-width: 500px;">
+                            <video autoplay controls muted loop playsinline preload="metadata"
+                                poster="/images/projects/rhythm-flappy/anim-fall-poster.webp"
+                                aria-label="Video of the birds falling animation.">
+                                <source src="/videos/projects/rhythm-flappy/anim-fall.webm" type="video/webm">
+                                <source src="/videos/projects/rhythm-flappy/anim-fall.mp4" type="video/mp4">
+                                Unsupported media type.
+                            </video>
+                        </div>
+                        <figcaption class="caption">Falling animation</figcaption>
+                    </figure>
                 </div>
             </div>
             
             <h3 class="title-project-section text-center">Backgrounds</h3>
-            <p>
-                A city illuminated by its own artificial lights, divided into 3 seamless layers to give 
-                the illusion of paralax and movement. Illustrated with Clip Studio Paint.
+            <p class="mb-0">
+                A cartoon city illuminated by its own artificial lights, divided into 3 seamless layers that scrool at different
+                speeds to give the illusion of paralax and movement. Illustrated with Clip Studio Paint.
             </p>
-            <div class="row g-4 py-3 align-items-center">
-                <div class="col-md-8">
-                    
+            <div class="ratio ratio-16x9 mx-auto" style="max-width: 800px;">
+                <video autoplay controls muted loop playsinline preload="metadata"
+                    poster="/images/projects/rhythm-flappy/bg-scrolling-poster.webp"
+                    aria-label="Video of the scrolling background with parallax">
+                    <source src="/videos/projects/rhythm-flappy/bg-scrolling.webm" type="video/webm">
+                    <source src="/videos/projects/rhythm-flappy/bg-scrolling.mp4" type="video/mp4">
+                    Unsupported media type.
+                </video>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <figure>
+                        <img src="/images/projects/rhythm-flappy/bg-1.webp" alt="Back layer of the scrolling background"
+                         class="img-fluid" width="520" height="225" loading="lazy">
+                        <figcaption class="caption">Back layer</figcaption>
+                    </figure>
                 </div>
-                <div class="col-md-4">
-                   
+                <div class="col-md-6">                    
+                    <figure>
+                        <img src="/images/projects/rhythm-flappy/bg-2.webp" alt="Middle layer of the scrolling background"
+                        class="img-fluid" width="520" height="225" loading="lazy">
+                        <figcaption class="caption">Middle layer</figcaption>
+                   </figure>
                 </div>
-            </div>            
+            </div>
+            <div class="mx-auto" style="max-width: 350px;">
+                <figure>
+                    <img src="/images/projects/rhythm-flappy/bg-3.webp" alt="Front layer of the scrolling background" 
+                    class="img-fluid" width="520" height="225" loading="lazy">
+                    <figcaption class="caption">Front layer</figcaption>
+                </figure>        
+            </div>
         </div>
     </main>
 
