@@ -381,6 +381,32 @@ section { padding-block: var(--space-section); }
   translate: 0 -0.15em;
 }
 
+.link-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid color-mix(in srgb, currentColor 55%, transparent);
+  border-radius: 999px;
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+
+.link-pill:hover,
+.link-pill:focus-visible {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+  background-color: color-mix(in srgb, var(--color-accent) 12%, transparent);
+}
+
+.link-pill .icon {
+  width: 1.25em;
+  height: 1.25em;
+}
+
 /* Carousels */
 .carousel-item img {
   display: block;
