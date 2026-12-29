@@ -1,55 +1,242 @@
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="dark">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="An educational desktop and web application that shows the brain divided into lobes.">
-        
-        <title>Brain Anatomy Viewer | Christian González</title>
-        
-        <link rel="canonical" href="https://yourusername.github.io/projects/brain-app/brain-app.html">
-        <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="/styles/style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A tool for generating keyframe data from speech.">
 
-    <body class="ex-project-page">
-        <header class="project-header sticky-top">
-            <div class="container">
-                <a href="#top" class="btn-round btn-round-light btn-round-link" aria-label="Scroll to top of page">
-                    <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
-                </a>
-                <a href="/#portfolio" class="icon-link fw-medium pt-1">
-                    <span class="icon icon-home" aria-hidden="true"></span>
-                    <span>Full Portfolio</span>
+    <title>Speech-Driven Facial Animation | Christian González</title>
+
+    <link rel="canonical" href="https://chrisalmonte.github.io/projects/ser-animation/ser-animation.html">
+    <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+
+<body class="project-page">
+    <header class="project-header sticky-top">
+        <div class="container">
+            <a href="#top" class="btn-round btn-round-light btn-round-link" aria-label="Scroll to top of page">
+                <span class="icon icon-modal-scroll-top" aria-hidden="true"></span>
+            </a>
+            <a href="/#portfolio" class="icon-link fw-medium pt-1">
+                <span class="icon icon-home" aria-hidden="true"></span>
+                <span>Full Portfolio</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="container pb-5">
+        <h1 class="text-center pt-5 title-project-page">Speech-Driven Facial Animation</h1>
+        <h2 class="text-center visually-hidden">Project Description</h2>
+        <hr class="divider">
+        <div class="project-content">
+            <h3 class="title-project-section text-center">About</h3>
+            <p class="text-start">
+                Developed as part of my Master's thesis. This tool takes a single-speaker speech audio file and
+                its transcript to generate time-aligned keyframe data for emotional states (including intensity) and visemes, 
+                exported as JSON files.
+            </p>
+            <p>
+                The inference model is only used for emotion recognition, so animators retain full control 
+                over visual style, art direction, and final motion. 
+                A custom Unity importer converts the generated JSON into animation assets.
+            </p>
+
+            <p class="mb-1"><span class="text-keyword">Tools</span>:
+                Python | C# | Unity | Blender
+            </p>
+            <p class="mb-2"><span class="text-keyword">Relevant Libraries</span>:
+                PyTorch | Transformers | Bournemouth Forced Aligner | audioFlux | librosa | Silero VAD | FastAPI | PEFT
+            </p>
+
+            <div class="text-center text-md-end pt-4 pb-3">
+                <a href="https://github.com/chrisalmonte/Animacronica" class="link-pill" target="_blank" rel="noopener noreferrer">
+                    <span class="icon icon-github" aria-hidden="true"></span>
+                    <span>GitHub Repo</span>
                 </a>
             </div>
-        </header>
-
-        <main class="container pb-5">
-            <h1 class="text-center pt-5">Brain Anatomy Viewer</h1>
-            <h2 class="text-center visually-hidden">Project Description</h2>
-            <hr class="h-line">
-            <div class="project-content">
-                <h3 class="h-project-section text-center pb-3">About</h3>
-                <p class="text-start">A desktop/web application meant as a learning tool. It shows the brain divided into lobes and
-                    displays their
-                    information accordingly.</p>
-                <h3 class="h-project-section text-center mt-5 pb-3">Demo Video</h3>
-                <div class="ratio ratio-16x9 mb-3">
-                    <iframe title="Demo video of Brain Viewer app"
-                        src="https://player.vimeo.com/video/693665156?h=93d7c255e8&amp;autoplay=1&amp;loop=1&amp;muted=1"
-                        referrerpolicy="strict-origin-when-cross-origin" style="border:0" loading="lazy"
-                        allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+            
+            <div class="project-band">
+                <h3 class="title-project-section text-center mt-0">Showcase</h3>
+                <div class="ratio ratio-16x9 py-3">
+                    <video controls playsinline preload="metadata"
+                        poster="/images/projects/ser-animation/demo-1-poster.webp" 
+                        aria-label="Video of the resulting animations.">
+                        <source src="/videos/projects/ser-animation/demo-1.webm" type="video/webm">
+                        <source src="/videos/projects/ser-animation/demo-1.mp4" type="video/mp4">
+                        Unsupported media type.
+                    </video>
                 </div>
-                <h3 class="h-project-section text-center mt-5 pb-3">Try the App (Desktop Recommended)</h3>
-                <div class="d-flex justify-content-center">
-                    <iframe frameborder="0" src="https://itch.io/embed/1460629?border_width=2&amp;dark=true" width="554"
-                        height="169">
-                        <a href="https://chrisalmonte.itch.io/brainanatomy">Brain Anatomy Viewer by chrisalmonte</a>
-                    </iframe>
+                <p class="pt-3 mb-2">
+                    Since the output consists of JSON keyframes for emotion and viseme parameters, 
+                    it can be adapted to different character rigs or animation pipelines. 
+                    For this demonstration, the Rain rig from Blender Studio was used.
+                    Blendshapes for each identifiable emotion as well as the 10 Preston Blair visemes were 
+                    created in Blender. 
+                    Examples are shown below.
+                </p>
+                <p class="text-subdued pb-3">Character credit: Rain Rig (CC) Blender Foundation | studio.blender.org</p>
+
+                <figure class="py-3">
+                    <div class="row g-3">
+                        <div class="col-md-6 text-center">
+                            <img src="/images/projects/ser-animation/rain-example-emotions.webp" 
+                            alt="Some emotion blendshapes for the Rain character rig"
+                            class="img-fluid" width="720" height="720" loading="lazy" style="max-width: 300px;">
+                        </div>
+                        <div class="col-md-6 text-center">
+                            <img src="/images/projects/ser-animation/rain-example-visemes.webp" 
+                            alt="Some viseme blendshapes for the Rain character rig"
+                            class="img-fluid" width="720" height="720" loading="lazy" style="max-width: 300px;">
+                        </div>
+                    </div>
+                    <figcaption class="caption">Blendshape examples</figcaption>
+                </figure>
+                <p>
+                    For this character, a Unity animation controller maps parameters directly to 
+                    their corresponding blendshapes.
+                </p>
+                <p>
+                    The custom importer converts the exported JSON files into native animation assets that can be 
+                    assigned, played and modified in the editor. This is just one way the generated keyframe
+                    data can be integrated into an animation pipeline.
+                </p>
+                <div class="d-flex justify-content-center py-3">
+                    <div class="mx-auto" style="max-width: 600px;">
+                        <figure>
+                            <img src="/images/projects/ser-animation/unity-curves.webp"
+                            alt="Animation as an editable asset"
+                            class="img-fluid" width="1122" height="513" loading="lazy">
+                            <figcaption class="caption">Generated animation as a Unity asset</figcaption>
+                        </figure>
+                    </div>
                 </div>
             </div>
-        </main>
-    </body>
+            
+            <h3 class="title-project-section text-center">Inference Model</h3>
+            <p>
+                For emotion recognition, LoRA adapters for WavLM-Base+ were trained on the RAVDESS, CREMA-D, 
+                and MSP-Podcast 2.0 datasets
+                using K-fold cross-validation in order to ensure speaker independency.
+                Classification and regression heads predict discrete emotional states (neutral, happiness, sadness, 
+                anger, fear, disgust, surprise) alongside continuous valence, activation, and dominance 
+                values normalized from 0 to 1, using activation to represent emotion intensity.
+            </p>                
+            <p>
+                For the viseme keyframes, the Bournemouth Forced Aligner (BFA) is used to generate International 
+                Phonetic Alphabet timestamps using the transcript as a reference. 
+                These can be used directly, but for simplicity they were mapped to Preston Blair's 10-viseme set.
+            </p>
+
+            <h4 class="title-project-subsection text-center">Results</h4>
+            <p>The models achieved:</p>
+            <ul>
+                <li>
+                    A Concordance Correlation Coefficient (CCC) of <span class="text-keyword">0.70</span>
+                    for activation on the MSP-Podcast 2.0 Test 1 set.
+                </li>
+                <li>
+                    An accuracy of <span class="text-keyword">0.7024 &plusmn; 0.0223</span> 
+                    for 6-class emotion classification on CREMA-D.
+                </li>
+                <li>
+                    An accuracy of <span class="text-keyword">0.7701 &plusmn; 0.0562</span> 
+                    for 7-class emotion classification on RAVDESS.
+                </li>
+            </ul>
+            <p>
+                The corresponding confusion matrices are shown below (Calm and Neutral were merged into a 
+                single class in RAVDESS).
+            </p>
+
+            <div class="row g-4 py-3 align-items-center">
+                <div class="col-md-6">
+                    <figure>
+                        <img src="/images/projects/ser-animation/confusion-matrix_crema-d.webp" 
+                        alt="Confusion matrix for CREMA-D"
+                        class="img-fluid" width="500" height="500" loading="lazy">
+                        <figcaption class="caption">Confusion matrix for CREMA-D</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-6">
+                    <figure>
+                        <img src="/images/projects/ser-animation/confusion-matrix_ravdess.webp" 
+                        alt="Confusion matrix for RAVDESS"
+                        class="img-fluid" width="500" height="500" loading="lazy">
+                        <figcaption class="caption">Confusion matrix for RAVDESS</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <p>
+                With the use of LoRA adapters, the models can stay lightweight while keeping only
+                a single instance of the backbone model in memory. The pipeline has been successfully run on a PC with
+                4GB VRAM (NVIDIA GeForce GTX 1050 mobile) and 8GB RAM.
+            </p>
+
+            <h3 class="title-project-section text-center">Data Flow</h3>
+            <p>
+                The audio file is first resampled to 16kHz and converted to mono if needed. Then, Silero VAD is 
+                used to detect speech segments and trim long silent sections. The speech is next split into 
+                overlapping windows with a Hamming window function applied, before feeding the resulting segments 
+                into the emotion recognition model.
+            </p>
+            <p>
+                Each emotion keyframe is placed at the midpoint of its corresponding window, while the untrimmed audio is
+                separately sent to the BFA for phoneme alignment.
+            </p>
+            <div class="d-flex justify-content-center">
+                <figure class="py-3">
+                    <img src="/images/projects/ser-animation/data-flow.webp"
+                    alt="Diagram of the inference model structure"
+                    class="img-fluid" width="1680" height="440" loading="lazy">
+                    <figcaption class="caption">Inference model structure</figcaption>
+                </figure>
+            </div>
+            <p>
+                The inference results are regularized to prevent jittery animations. Emotion intensity curves are
+                smoothed with a Savitzky-Golay filter, while emotion category predictions are filtered to remove sudden
+                switches and outliers.
+            </p>
+            <div class="d-flex justify-content-center">
+                <div class="mx-auto" style="max-width: 550px;">
+                    <figure class="py-3">
+                        <img src="/images/projects/ser-animation/regularization.webp"
+                        alt="Example of intensity regularization"
+                        class="img-fluid" width="1900" height="889" loading="lazy">
+                        <figcaption class="caption">Example of intensity regularization</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <p>
+                Emotion keyframes are then realigned to the original untrimmed audio timeline. Finally,
+                separate JSON files for emotion and viseme keyframes are saved, along with plots of the inferred emotion data.
+            </p>
+            
+            <h3 class="title-project-section text-center">CLI Tool</h3>
+            <p>
+                A command-line interface (CLI) tool was built to run the pipeline, backed by a local FastAPI server that keeps 
+                the model in memory and handles requests.                 
+                Defaults use the best-performing settings, with flags to change the following parameters:
+            </p>
+            <ul>
+                <li>Stride size</li>
+                <li>Window size</li>
+                <li>Window function</li>
+                <li>Batch size</li>
+                <li>Threshold for including or dropping trailing windows</li>
+                <li>Skipping emotion recognition or phoneme alignment</li>
+                <li>Skipping logging and plots</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="text-center">
+        <div class="footer">
+            <p class="pt-4 pb-2">© Christian González 2026</p>
+        </div>
+    </footer>
+</body>
+
 </html>

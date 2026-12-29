@@ -303,8 +303,8 @@ section { padding-block: var(--space-section); }
 
 .title-project-subsection { 
   font-size: 1.2rem;
-  margin-top: 1.5rem;
-  padding-bottom: 0.5rem;
+  margin-top: 2rem;
+  padding-bottom: 1rem;
 }
 
 .modal {
