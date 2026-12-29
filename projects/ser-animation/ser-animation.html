@@ -33,7 +33,7 @@
         <hr class="divider">
         <div class="project-content">
             <h3 class="title-project-section text-center">About</h3>
-            <p class="text-start">
+            <p>
                 Developed as part of my Master's thesis. This tool takes a single-speaker speech audio file and
                 its transcript to generate time-aligned keyframe data for emotional states (including intensity) and visemes, 
                 exported as JSON files.
@@ -60,7 +60,7 @@
             
             <div class="project-band">
                 <h3 class="title-project-section text-center mt-0">Showcase</h3>
-                <div class="ratio ratio-16x9 py-3">
+                <div class="ratio ratio-16x9">
                     <video controls playsinline preload="metadata"
                         poster="/images/projects/ser-animation/demo-1-poster.webp" 
                         aria-label="Video of the resulting animations.">
@@ -107,7 +107,7 @@
                     <div class="mx-auto" style="max-width: 600px;">
                         <figure>
                             <img src="/images/projects/ser-animation/unity-curves.webp"
-                            alt="Animation as an editable asset"
+                            alt="Unity animation curves for the generated emotion and viseme parameters."
                             class="img-fluid" width="1122" height="513" loading="lazy">
                             <figcaption class="caption">Generated animation as a Unity asset</figcaption>
                         </figure>
@@ -119,7 +119,7 @@
             <p>
                 For emotion recognition, LoRA adapters for WavLM-Base+ were trained on the RAVDESS, CREMA-D, 
                 and MSP-Podcast 2.0 datasets
-                using K-fold cross-validation in order to ensure speaker independency.
+                using speaker-independent K-fold cross-validation.
                 Classification and regression heads predict discrete emotional states (neutral, happiness, sadness, 
                 anger, fear, disgust, surprise) alongside continuous valence, activation, and dominance 
                 values normalized from 0 to 1, using activation to represent emotion intensity.
@@ -155,7 +155,7 @@
                 <div class="col-md-6">
                     <figure>
                         <img src="/images/projects/ser-animation/confusion-matrix_crema-d.webp" 
-                        alt="Confusion matrix for CREMA-D"
+                        alt="Image of the confusion matrix of the for the CREMA-D dataset"
                         class="img-fluid" width="500" height="500" loading="lazy">
                         <figcaption class="caption">Confusion matrix for CREMA-D</figcaption>
                     </figure>
@@ -163,7 +163,7 @@
                 <div class="col-md-6">
                     <figure>
                         <img src="/images/projects/ser-animation/confusion-matrix_ravdess.webp" 
-                        alt="Confusion matrix for RAVDESS"
+                        alt="Image of the Confusion matrix for the RAVDESS dataset"
                         class="img-fluid" width="500" height="500" loading="lazy">
                         <figcaption class="caption">Confusion matrix for RAVDESS</figcaption>
                     </figure>
@@ -172,12 +172,12 @@
             <p>
                 With the use of LoRA adapters, the models can stay lightweight while keeping only
                 a single instance of the backbone model in memory. The pipeline has been successfully run on a PC with
-                4GB VRAM (NVIDIA GeForce GTX 1050 mobile) and 8GB RAM.
+                4 GB VRAM (NVIDIA GeForce GTX 1050 mobile) and 8 GB RAM.
             </p>
 
             <h3 class="title-project-section text-center">Data Flow</h3>
             <p>
-                The audio file is first resampled to 16kHz and converted to mono if needed. Then, Silero VAD is 
+                The audio file is first resampled to 16 kHz and converted to mono if needed. Then, Silero VAD is 
                 used to detect speech segments and trim long silent sections. The speech is next split into 
                 overlapping windows with a Hamming window function applied, before feeding the resulting segments 
                 into the emotion recognition model.
@@ -203,7 +203,7 @@
                 <div class="mx-auto" style="max-width: 550px;">
                     <figure class="py-3">
                         <img src="/images/projects/ser-animation/regularization.webp"
-                        alt="Example of intensity regularization"
+                        alt="Example of intensity regularization showing a smoothed intensity curve"
                         class="img-fluid" width="1900" height="889" loading="lazy">
                         <figcaption class="caption">Example of intensity regularization</figcaption>
                     </figure>

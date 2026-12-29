@@ -343,6 +343,11 @@ section { padding-block: var(--space-section); }
   background-image: linear-gradient(to bottom right, var(--color-modal-gradient-top), var(--color-modal-gradient-bottom));
 }
 
+#projectModalBody {
+  max-width: 45rem;
+  margin-inline: auto;
+}
+
 .project-header {
   background-color: color-mix(in srgb, var(--color-navbar) 85%, transparent);
   backdrop-filter: blur(6px);
